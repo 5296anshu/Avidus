@@ -1,0 +1,17 @@
+*node_modules/
+*env/
+dist/
+build/
+coverage/
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.bak
+*.tmp
+*.tsbuildinfo
+package-lock.json
+# Ignore all files in the public directory except for index.html
